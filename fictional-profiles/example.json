@@ -1,0 +1,7 @@
+{
+  "schema": "f03-closed-fictional-profiles-v1",
+  "profiles": [
+    {"id": "fiction-71", "route_code": "R1", "scheduled_hour": 17, "scheduled_departure": "2042-02-07T17:30:00Z", "schedule_issued": "2042-02-06T14:00:00Z", "weather_issued": "2042-02-07T15:00:00Z", "forecast_precipitation": false, "as_of": "2042-02-07T15:00:00Z"},
+    {"id": "fiction-72", "route_code": "R1", "scheduled_hour": 17, "scheduled_departure": "2042-02-07T17:30:00Z", "schedule_issued": "2042-02-06T14:00:00Z", "weather_issued": "2042-02-07T15:00:00Z", "forecast_precipitation": true, "as_of": "2042-02-07T15:00:00Z"}
+  ]
+}

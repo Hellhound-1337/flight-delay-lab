@@ -26,9 +26,7 @@ In the reviewed September 2026 BTS cohort, 6,798 rows across 12 directions left 
 
 - [f03.py](f03.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809810ea222f446c9ddfe5e)
 

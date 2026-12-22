@@ -28,7 +28,7 @@ In the reviewed September 2026 BTS cohort, 6,798 rows across 12 directions left 
 
 ## Case study
 
-[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
+[Portfolio case index](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 

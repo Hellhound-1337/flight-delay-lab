@@ -1,6 +1,6 @@
 # Pre-Departure Flight Delay Lab
 
-Evaluate a delay model using only information that would exist before departure.
+Would the same prediction have been possible before departure? Evaluate a delay model using only information available at that point.
 
 ## Run locally
 
@@ -28,8 +28,8 @@ In the reviewed September 2026 BTS cohort, 6,798 rows across 12 directions left 
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809810ea222f446c9ddfe5e)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
